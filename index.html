@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Большой теннис в Твери. Тренировки для детей и взрослых · СК «Феникс»</title>
+  <meta name="description" content="Тренировки по большому теннису в Твери для детей и взрослых на крытом корте СК «Феникс». Индивидуальные и групповые занятия с тренером. Аренда корта, мячей и ракеток включена." />
+  <meta name="theme-color" content="#12150e" />
+
+  <meta property="og:title" content="Большой теннис в Твери. Тренировки для детей и взрослых" />
+  <meta property="og:description" content="Крытый корт СК «Феникс». Индивидуальные и групповые тренировки круглый год. Запишитесь на первое занятие." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">К основному содержанию</a>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="brand" href="#main" aria-label="Большой теннис в Твери">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2.4"/>
+            <path d="M4.5 9C10 13 10 19 4.5 23" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M27.5 9C22 13 22 19 27.5 23" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">Большой&nbsp;теннис<small>Тверь · СК «Феникс»</small></span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Основная навигация">
+        <a href="#about">О клубе</a>
+        <a href="#formats">Кому подойдёт</a>
+        <a href="#pricing">Цены</a>
+        <a href="#start">Как начать</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="btn btn--ghost btn--sm nav__phone" href="tel:+79038085785">+7&nbsp;903&nbsp;808-57-85</a>
+        <a class="btn btn--primary btn--sm" href="#contact">Записаться</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Меню" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <span class="eyebrow eyebrow--light">Теннисный клуб в Твери</span>
+          <h1 class="hero__title">Большой теннис<br><span class="accent-text">для детей и взрослых</span></h1>
+          <p class="hero__sub">Крытый корт СК «Феникс» в Больших Перемерках. Тренируем с нуля и доводим до турниров, занимаемся круглый год в удобное время.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#contact">Записаться на тренировку</a>
+            <a class="btn btn--outline-light" href="#pricing">Смотреть цены</a>
+          </div>
+          <ul class="hero__meta">
+            <li><strong>от 1 100 ₽</strong><span>за тренировку</span></li>
+            <li><strong>Круглый год</strong><span>крытый корт</span></li>
+            <li><strong>С 5 лет</strong><span>дети и взрослые</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__media">
+          <img
+            src="https://images.unsplash.com/photo-1545151414-8a948e1ea54f?w=900&q=70&auto=format&fit=crop"
+            alt="Теннисистка выполняет удар на корте"
+            width="640" height="800" fetchpriority="high" />
+          <div class="hero__badge">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Ракетки и мячи дадим на занятии
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <section class="strip" aria-label="Преимущества">
+      <div class="strip__inner">
+        <div class="strip__item">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><path d="M3 21V8l9-5 9 5v13" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 21v-6h6v6" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          <span>Крытый зал, не зависим от погоды</span>
+        </div>
+        <div class="strip__item">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>Тренеры с турнирным опытом</span>
+        </div>
+        <div class="strip__item">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><rect x="3" y="4" width="18" height="17" rx="2" stroke="currentColor" stroke-width="2"/><path d="M3 9h18M8 2v4M16 2v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>Гибкое расписание, утро и вечер</span>
+        </div>
+        <div class="strip__item">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Пробное занятие без обязательств</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="about__grid">
+        <div class="about__media reveal">
+          <img
+            src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=820&q=70&auto=format&fit=crop"
+            alt="Игрок подаёт мяч на корте" width="620" height="760" loading="lazy" />
+        </div>
+        <div class="about__copy reveal">
+          <h2 class="section__title">Учим играть в теннис<br>в своё удовольствие</h2>
+          <p>«Большой теннис в Твери» это занятия для детей и взрослых на базе спортивного комплекса «Феникс» в посёлке Большие Перемерки. Мы ставим технику с первого мяча: правильный хват, работу ног, подачу и игру у сетки.</p>
+          <p>Приходят к нам по-разному: кто-то хочет, чтобы ребёнок рос здоровым и собранным, кто-то приходит снять стресс после работы, а кто-то готовится к любительским турнирам. Под каждую задачу подбираем нагрузку и формат.</p>
+          <ul class="checklist">
+            <li>Индивидуально и в группах до 6 человек</li>
+            <li>Инвентарь предоставляем, приходите налегке</li>
+            <li>Тёплый зал и ровное покрытие весь год</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMATS / BENTO -->
+    <section class="section formats" id="formats">
+      <div class="section__head">
+        <h2 class="section__title">Кому подойдут тренировки</h2>
+        <p class="section__lead">Группы формируем по возрасту и уровню, поэтому комфортно и новичку, и тем, кто уже держал ракетку.</p>
+      </div>
+
+      <div class="bento">
+        <article class="bento__cell bento__cell--feature reveal">
+          <img src="https://images.unsplash.com/photo-1595435742656-5272d0b3fa82?w=900&q=65&auto=format&fit=crop" alt="Юная теннисистка с мячами" loading="lazy" />
+          <div class="bento__overlay">
+            <h3>Дети с 5 лет</h3>
+            <p>Игровая подача материала, координация, дисциплина и первые победы. Мягкие мячи и подходящие по росту ракетки.</p>
+          </div>
+        </article>
+
+        <article class="bento__cell bento__cell--tint reveal">
+          <span class="bento__num">01</span>
+          <h3>Взрослые с нуля</h3>
+          <p>Никогда не играли? Идеально. За несколько занятий вы уверенно перебиваете мяч через сетку и держите розыгрыш.</p>
+        </article>
+
+        <article class="bento__cell reveal">
+          <span class="bento__num">02</span>
+          <h3>Группы по уровню</h3>
+          <p>2 раза в неделю в компании единомышленников. Доступная цена и живая игровая практика.</p>
+        </article>
+
+        <article class="bento__cell bento__cell--dark reveal">
+          <span class="bento__num">03</span>
+          <h3>Подготовка к турнирам</h3>
+          <p>Индивидуальная работа над техникой, тактикой и физикой для любительских соревнований 10S и open-категорий.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section pricing" id="pricing">
+      <div class="section__head">
+        <span class="eyebrow">Стоимость</span>
+        <h2 class="section__title">Прозрачные цены, всё включено</h2>
+        <p class="section__lead">В стоимость уже входят работа тренера, аренда корта, мячи и ракетка. Доплачивать на месте не нужно.</p>
+      </div>
+
+      <div class="plans">
+        <article class="plan reveal">
+          <div class="plan__head">
+            <h3>Индивидуальная тренировка</h3>
+            <p>Максимум внимания тренера и быстрый прогресс: занимаемся в вашем темпе.</p>
+          </div>
+          <div class="plan__price"><span class="plan__amount">1 100 ₽</span><span class="plan__unit">/ 1 час</span></div>
+          <ul class="plan__list">
+            <li>Персональный тренер на корте</li>
+            <li>Аренда корта включена</li>
+            <li>Мячи и ракетка предоставляются</li>
+            <li>Удобное время по записи</li>
+          </ul>
+          <a class="btn btn--outline" href="#contact">Записаться</a>
+        </article>
+
+        <article class="plan plan--featured reveal">
+          <span class="plan__tag">Выгоднее всего</span>
+          <div class="plan__head">
+            <h3>Групповые занятия</h3>
+            <p>8 тренировок в месяц в группе от 4 человек: спорт и общение по приятной цене.</p>
+          </div>
+          <div class="plan__price"><span class="plan__amount">4 200 ₽</span><span class="plan__unit">/ 8 занятий</span></div>
+          <ul class="plan__list">
+            <li>2 тренировки в неделю по 1 часу</li>
+            <li>Группа от 4 участников по уровню</li>
+            <li>Тренер, корт и инвентарь включены</li>
+            <li>≈ 525 ₽ за одно занятие</li>
+          </ul>
+          <a class="btn btn--primary" href="#contact">Записаться в группу</a>
+        </article>
+      </div>
+      <p class="pricing__note">Точную стоимость детских групп и абонементов уточняйте по телефону, подберём формат под ваш запрос.</p>
+    </section>
+
+    <!-- HOW TO START -->
+    <section class="section start" id="start">
+      <div class="section__head">
+        <h2 class="section__title">Как начать заниматься</h2>
+        <p class="section__lead">Три простых шага от звонка до первого удара по мячу.</p>
+      </div>
+
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step__no">1</span>
+          <h3>Позвоните или напишите</h3>
+          <p>Свяжитесь по телефону, в WhatsApp или Viber. Расскажем про свободное время и подберём формат.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__no">2</span>
+          <h3>Приходите на пробное</h3>
+          <p>Знакомимся с тренером и кортом. Ракетку и мячи дадим, нужна только удобная обувь и форма.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__no">3</span>
+          <h3>Тренируйтесь регулярно</h3>
+          <p>Выбираете индивидуальные занятия или группу и закрепляете прогресс из недели в неделю.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery" id="gallery">
+      <div class="section__head">
+        <h2 class="section__title section__title--light">Корт и атмосфера</h2>
+        <p class="section__lead section__lead--light">Немного кадров с тренировок и того, что ждёт вас на корте.</p>
+      </div>
+      <div class="grid-gallery">
+        <figure class="grid-gallery__item reveal"><img src="https://images.unsplash.com/photo-1622163642998-1ea32b0bbc67?w=700&q=65&auto=format&fit=crop" alt="Ракетка и мяч на корте" loading="lazy" /></figure>
+        <figure class="grid-gallery__item grid-gallery__item--tall reveal"><img src="https://images.unsplash.com/photo-1620742820748-87c09249a72a?w=700&q=65&auto=format&fit=crop" alt="Грунтовый корт сверху" loading="lazy" /></figure>
+        <figure class="grid-gallery__item reveal"><img src="https://images.unsplash.com/photo-1542144582-1ba00456b5e3?w=700&q=65&auto=format&fit=crop" alt="Ракетка и мяч на зелёном корте" loading="lazy" /></figure>
+        <figure class="grid-gallery__item reveal"><img src="https://images.unsplash.com/photo-1558365849-6ebd8b0454b2?w=700&q=65&auto=format&fit=crop" alt="Разметка теннисного корта" loading="lazy" /></figure>
+        <figure class="grid-gallery__item grid-gallery__item--wide reveal"><img src="https://images.unsplash.com/photo-1547934045-2942d193cb49?w=900&q=65&auto=format&fit=crop" alt="Теннисный мяч с отражением" loading="lazy" /></figure>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="faq__grid">
+        <div class="faq__intro">
+          <span class="eyebrow">Частые вопросы</span>
+          <h2 class="section__title">Коротко о главном</h2>
+          <p class="section__lead">Не нашли свой вопрос? Позвоните, ответим и поможем выбрать.</p>
+          <a class="btn btn--primary" href="tel:+79038085785">Позвонить нам</a>
+        </div>
+
+        <div class="faq__list">
+          <details class="faq__item">
+            <summary>Нужен ли свой инвентарь?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>Нет. Ракетки и мячи мы предоставляем на тренировке. Возьмите с собой спортивную форму и кроссовки с нескользящей подошвой.</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>С какого возраста берёте детей?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>Обычно с 5 лет. Для самых маленьких используем облегчённые мячи и короткие ракетки, занятия проходят в игровой форме.</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>Я никогда не играл, это не поздно?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>Совсем нет. Большая часть взрослых приходит с нуля. Уже на первых занятиях вы научитесь стабильно перебивать мяч и вести розыгрыш.</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>Где именно проходят тренировки?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>В спортивном комплексе «Феникс»: г. Тверь, посёлок Большие Перемерки, д. 42. Корт крытый, поэтому занимаемся круглый год.</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>Как записаться на занятие?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>Позвоните по телефону +7 903 808-57-85 или напишите в WhatsApp либо Viber. Подберём удобное время и формат.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section reviews" id="reviews">
+      <div class="section__head">
+        <h2 class="section__title">Что говорят ученики</h2>
+      </div>
+      <div class="reviews__grid">
+        <figure class="review reveal">
+          <blockquote>Сын занимается полгода и не хочет пропускать ни одной тренировки. Стал собраннее, появилась настоящая спортивная цель.</blockquote>
+          <figcaption><strong>Марина К.</strong><span>мама ученика, 9 лет</span></figcaption>
+        </figure>
+        <figure class="review reveal">
+          <blockquote>Пришёл «для здоровья» без всякого опыта. Через пару месяцев уже играю полноценные сеты с друзьями. Тренер объясняет спокойно и по делу.</blockquote>
+          <figcaption><strong>Алексей Д.</strong><span>занимается индивидуально</span></figcaption>
+        </figure>
+        <figure class="review reveal">
+          <blockquote>Удобно, что корт крытый и можно ходить зимой. Группа дружная, цена адекватная, заряжаешься энергией на всю неделю.</blockquote>
+          <figcaption><strong>Ольга В.</strong><span>групповые занятия</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="contact__grid">
+        <div class="contact__info">
+          <span class="eyebrow eyebrow--light">Контакты</span>
+          <h2 class="section__title section__title--light">Запишитесь на первую тренировку</h2>
+          <p class="contact__lead">Позвоните или напишите удобным способом, поможем выбрать время и формат занятий.</p>
+
+          <ul class="contact__list">
+            <li>
+              <span class="contact__label">Телефон</span>
+              <a href="tel:+79038085785">+7 903 808-57-85</a>
+            </li>
+            <li>
+              <span class="contact__label">Адрес</span>
+              <span>г. Тверь, посёлок Большие Перемерки, д. 42<br>СК «Феникс»</span>
+            </li>
+            <li>
+              <span class="contact__label">Режим</span>
+              <span>Ежедневно по предварительной записи</span>
+            </li>
+          </ul>
+
+          <div class="contact__channels">
+            <a class="btn btn--primary" href="tel:+79038085785">Позвонить</a>
+            <a class="btn btn--chan btn--wa" href="https://wa.me/79038085785" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn--chan btn--vb" href="viber://chat?number=%2B79038085785">Viber</a>
+          </div>
+        </div>
+
+        <div class="contact__map reveal">
+          <iframe
+            title="Карта: СК «Феникс», Большие Перемерки, Тверь"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=35.9460%2C56.8000%2C36.0060%2C56.8260&layer=mapnik&marker=56.8130%2C35.9760"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="brand__text brand__text--footer">Большой&nbsp;теннис<small>Тверь · СК «Феникс»</small></span>
+        <p>Тренировки по большому теннису для детей и взрослых в Твери.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Подвал">
+        <a href="#about">О клубе</a>
+        <a href="#pricing">Цены</a>
+        <a href="#start">Как начать</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <div class="footer__contact">
+        <a href="tel:+79038085785">+7 903 808-57-85</a>
+        <span>г. Тверь, Большие Перемерки, 42</span>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year"></span> Большой теннис в Твери</span>
+      <a href="#hero">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <a class="fab" href="tel:+79038085785" aria-label="Позвонить">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 12l5 2v3a2 2 0 01-2 2A14 14 0 013 6a2 2 0 012-2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>
